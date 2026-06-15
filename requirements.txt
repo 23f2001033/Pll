@@ -1,0 +1,6 @@
+gradio>=4.44
+pytest>=8.0
+transformers>=4.44
+datasets>=2.20
+peft>=0.12
+accelerate>=0.33
